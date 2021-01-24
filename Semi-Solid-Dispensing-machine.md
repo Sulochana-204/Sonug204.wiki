@@ -1,2 +1,2 @@
 # Introduction
-  A dispensing machine is particularly intended for dispensing semi-solid products such as toothpaste, shampoo and water, etc.
+  A dispensing machine is particularly intended for dispensing semi-solid products such as toothpaste, shampoo and water, etc. It is used to avoid uncontrolled weighting mistakes, to avoid waste of products both for chemical auxiliaries and dyes and to ensure solution making consistently( correct water temperature, correct method of making, etc). To minimize production cost to a extend and to eliminates human error, by removing human decision making and intervention.  
